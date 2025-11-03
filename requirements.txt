@@ -2,3 +2,6 @@ ollama
 pyttsx3
 keyboard
 TTS
+requests
+openai
+sounddevice
